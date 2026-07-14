@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi 👋, I'm Pratik
 
-<!--
-**Pratik-hub-in/Pratik-hub-in** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🌱 Currently learning Git, GitHub, DSA, and Machine Learning
+- 💻 Interested in AI/ML, Data Science, and Web Development
+- 🎯 Goal: Become a Software Engineer and contribute to Open Source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- C++
+- Python
+- HTML
+- CSS
+- JavaScript (Learning)
+- Git & GitHub
+
+## 📚 Currently Working On
+- DSA Practice
+- Machine Learning Projects
+- Web Development
+
+## 📈 GitHub Goals (2026)
+- ✅ Build 10+ quality projects
+- ✅ Solve 300+ DSA problems
+- ✅ Contribute to Open Source
+- ✅ Maintain consistent GitHub activity
+
+---
+⭐ Thanks for visiting my profile!

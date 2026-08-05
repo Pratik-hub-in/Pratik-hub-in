@@ -19,7 +19,13 @@
 - DSA Practice
 - Machine Learning Projects
 - Web Development
+---
+## 📈 GitHub Contribution Graph
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pratik-hub-in&theme=react-dark&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
+</p>
+---
 ## 📈 GitHub Goals (2026)
 - ✅ Build 10+ quality projects
 - ✅ Solve 300+ DSA problems
